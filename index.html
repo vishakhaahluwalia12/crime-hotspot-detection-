@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>SafeZone AI FINAL</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+</head>
+<body>
+
+<div class="app">
+<h1>🛡️ SafeZone AI</h1>
+
+<div id="map"></div>
+
+<button onclick="getLocation()">📍 Locate</button>
+<button onclick="predict()">🔍 Predict</button>
+<button onclick="toggleHeatmap()">🔥 Heatmap</button>
+<button onclick="openDashboard()">📊 Dashboard</button>
+
+<div id="risk">Risk: --</div>
+
+<button class="sos">🚨 SOS</button>
+</div>
+
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+<script src="https://unpkg.com/leaflet.heat/dist/leaflet-heat.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>

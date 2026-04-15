@@ -1,0 +1,5 @@
+
+body{background:#0f172a;color:white;text-align:center;}
+#map{height:300px;margin:20px;border-radius:10px;}
+button{padding:12px;margin:8px;border-radius:10px;background:#2563eb;color:white;border:none;}
+.sos{background:red;}

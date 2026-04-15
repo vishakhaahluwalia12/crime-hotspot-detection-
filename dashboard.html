@@ -1,0 +1,23 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body style="background:#0f172a;color:white;text-align:center;">
+
+<h1>📊 Crime Dashboard</h1>
+<canvas id="chart"></canvas>
+
+<script>
+new Chart(document.getElementById('chart'), {
+type:'bar',
+data:{
+labels:['Mon','Tue','Wed','Thu','Fri','Sat','Sun'],
+datasets:[{label:'Crime',data:[12,19,8,15,20,25,18]}]
+}
+});
+</script>
+
+</body>
+</html>
